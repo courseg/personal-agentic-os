@@ -1,13 +1,13 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "personal-agentic-os-setup",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Six-session guided build of a personal file-based agentic OS: scope one role, capture how you operate and how you write, harvest real material into folders, write first workflows, and install a weekly review loop.",
   "author": {
     "name": "George Pratsos",
     "url": "https://github.com/courseg"
   },
-  "repository": "https://github.com/courseg/agentic-os-setup",
+  "repository": "https://github.com/courseg/personal-agentic-os",
   "license": "MIT",
   "keywords": [
     "agentic-os",
@@ -29,7 +29,7 @@
           "Read",
           "Write"
         ],
-        "websiteURL": "https://github.com/courseg/agentic-os-setup",
+        "websiteURL": "https://github.com/courseg/personal-agentic-os",
         "defaultPrompt": [
           "Build my personal agentic OS. Interview me.",
           "Continue building my agentic OS."

@@ -1,5 +1,5 @@
 ---
-name: personal-agentic-os-setup-onboarding
+name: setup
 description: Set up the personal agentic OS build after install. Use when someone has just installed the Personal Agentic OS Setup plugin and wants to begin, or asks how to start building their agentic OS.
 ---
 

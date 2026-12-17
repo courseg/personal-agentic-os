@@ -29,22 +29,22 @@ Everything is plain markdown. No database, no lock-in — you can read and edit 
 
 Sessions 2 and 3 spread across sittings. The build writes `BUILD-STATE.md` after every session, so you can stop and resume days later — just say **"continue building my agentic OS."**
 
-## Where it runs
+## Install
 
-Requires an agent with local file read/write. This repo is a portable Agent Plugins package (`plugin.json` + `skills/`) — install it with your agent's plugin or skill mechanism.
+The repo is a portable Agent Plugins package (`plugin.json` + `skills/`) with Claude-compatible and ChatGPT/Codex marketplace catalogs included, so you can install it from this GitHub URL.
 
 | Surface | What you need |
 |---------|--------------|
-| **ChatGPT desktop** | Switch the composer to **Work**, then select **Work locally** |
-| **Codex** | Open your session from inside the folder you are building in |
-| **Claude Code / Cowork** | Add the folder to the workspace |
-| **OpenWork** | Create a workspace pointed at your Documents folder |
+| **ChatGPT desktop (Work / Codex)** | Open **Plugins → Add → Add a marketplace**, paste `https://github.com/courseg/personal-agentic-os`, then install **Personal Agentic OS Setup**. In Work, select **Work locally** so the agent can write to your Documents folder. |
+| **Claude Cowork / Claude desktop** | Open **Customize → Plugins → Add → Add marketplace**, enter `courseg/personal-agentic-os` (or the full GitHub URL), then install **Personal Agentic OS Setup**. Add your Documents folder to the workspace. |
+| **Claude Code** | `claude plugin marketplace add courseg/personal-agentic-os` then `claude plugin install personal-agentic-os-setup@personal-agentic-os`. Open a session in the folder you are building in. |
+| **OpenWork** | In OpenWork Cloud, use **Import from GitHub** with this repo URL and install the plugin from your Library. For a local-only workspace, copy `skills/personal-agentic-os-setup/` into `.opencode/skills/personal-agentic-os-setup/` in the workspace. Point the workspace at your Documents folder. |
 
-ChatGPT Work is still rolling out, so it may not be in your account yet — Codex or Claude Code work today.
+ChatGPT Work is still rolling out, so **Add a marketplace** may not be in your account yet — Codex, Claude, and OpenWork work today.
 
 ## Getting started
 
-1. Install this plugin in your agent.
+1. Install the plugin using the steps above.
 2. Let it create the working folder (`Documents/my-agentic-os`) — or point the agent at a folder you choose.
 3. Say: **"Build my personal agentic OS. Interview me."**
 
@@ -53,14 +53,19 @@ Then answer, one question at a time.
 ## Repo layout
 
 ```
-plugin.json          # Agent Plugins manifest (com.openai extension)
+plugin.json                     # Agent Plugins manifest (OpenAI / OpenWork)
 skills/
-  setup/             # onboarding entry point
+  setup/                        # onboarding entry point
   personal-agentic-os-setup/
-    SKILL.md         # the six-session facilitator
-    references/      # one file per session + interview mechanics
-    assets/          # AGENTS.md / BUILD-STATE.md templates
-assets/              # icon + logo
+    SKILL.md                    # the six-session facilitator
+    references/                 # one file per session + interview mechanics
+    assets/                     # AGENTS.md / BUILD-STATE.md templates
+.claude-plugin/
+  plugin.json                   # Claude plugin manifest
+  marketplace.json              # Claude marketplace catalog (repo root install)
+.agents/plugins/
+  marketplace.json              # ChatGPT / Codex marketplace catalog
+assets/                         # icon + logo
 ```
 
 ## Design notes

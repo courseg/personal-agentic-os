@@ -1,0 +1,26 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "personal-agentic-os-setup",
+  "displayName": "Personal Agentic OS Setup",
+  "version": "1.0.2",
+  "description": "Build your own file-based personal agentic OS in six guided sessions: context, voice, workflows, and a weekly review loop.",
+  "logo": "assets/icon.png",
+  "suggestedPrompts": [
+    "Build my personal agentic OS. Interview me.",
+    "Continue building my agentic OS."
+  ],
+  "author": {
+    "name": "George Pratsos",
+    "url": "https://github.com/courseg"
+  },
+  "homepage": "https://github.com/courseg/personal-agentic-os",
+  "repository": "https://github.com/courseg/personal-agentic-os",
+  "license": "MIT",
+  "keywords": [
+    "agentic-os",
+    "second-brain",
+    "AGENTS.md",
+    "interview",
+    "onboarding"
+  ]
+}

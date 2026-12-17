@@ -10,8 +10,8 @@ description: >
   they work. Resume from BUILD-STATE.md if one exists in the working folder.
 compatibility: >
   Requires local file read/write. Claude Code, Cowork, ChatGPT desktop in
-  Work mode with "Work locally" selected, Codex, or OpenWork. Voice input
-  recommended but not required.
+  Work mode with "Work locally" selected, Codex, OpenWork, Google
+  Antigravity, or Gemini CLI. Voice input recommended but not required.
 metadata:
   default_tier: frontier
 ---

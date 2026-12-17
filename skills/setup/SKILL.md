@@ -41,6 +41,10 @@ Say one sentence, matched to the surface:
   tell me when it's done."
 - **OpenWork:** "Create a workspace pointed at your Documents folder and
   tell me when it's done."
+- **Google Antigravity:** "Open a workspace folder you can write to, or
+  switch to the folder you want to build in, and tell me when it's done."
+- **Gemini CLI:** "Start Gemini CLI from the folder you want to build in,
+  or approve workspace access when prompted, and tell me when it's ready."
 
 Then wait. Do not offer a copy-paste workaround. There isn't one.
 
@@ -61,6 +65,10 @@ Then give only the matching steps:
 - **Codex:** "Reopen Codex from inside `Documents/my-agentic-os`, or add it
   as the workspace folder."
 - **Claude Code:** "Open a session in `Documents/my-agentic-os`."
+- **Google Antigravity:** "Open `Documents/my-agentic-os` as your workspace
+  folder, or add it to the current workspace, and tell me when it's done."
+- **Gemini CLI:** "Restart Gemini CLI from inside
+  `Documents/my-agentic-os` and tell me when you're ready."
 
 ### 2c. Never ask them to build the structure
 

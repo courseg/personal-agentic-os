@@ -39,8 +39,11 @@ The repo is a portable Agent Plugins package (`plugin.json` + `skills/`) with Cl
 | **Claude Cowork / Claude desktop** | Open **Customize → Plugins → Add → Add marketplace**, enter `courseg/personal-agentic-os` (or the full GitHub URL), then install **Personal Agentic OS Setup**. Add your Documents folder to the workspace. |
 | **Claude Code** | `claude plugin marketplace add courseg/personal-agentic-os` then `claude plugin install personal-agentic-os-setup@personal-agentic-os`. Open a session in the folder you are building in. |
 | **OpenWork** | In OpenWork Cloud, use **Import from GitHub** with this repo URL and install the plugin from your Library. For a local-only workspace, copy `skills/personal-agentic-os-setup/` into `.opencode/skills/personal-agentic-os-setup/` in the workspace. Point the workspace at your Documents folder. |
+| **Google Antigravity** | In a terminal run `agy plugin install https://github.com/courseg/personal-agentic-os`, or install from the GitHub repository URL in the Antigravity app's plugin/customization flow. Then open the folder you want to build in as a workspace. |
+| **Gemini CLI** | Run `gemini extensions install https://github.com/courseg/personal-agentic-os`, restart Gemini CLI, and check `/skills list`. Start Gemini CLI from the folder you want to build in. |
+| **Gemini agent / Gemini Apps** | Gemini Apps does not install from a GitHub URL. Download the repo, then upload one skill folder at a time: [`skills/personal-agentic-os-setup/`](skills/personal-agentic-os-setup/) and [`skills/setup/`](skills/setup/) via **Skills → Create → Upload**. Gemini Enterprise: **Skills → Add → Upload skill** (upload the same folders, or zip a single skill folder). Note: Gemini Apps runs in the cloud and cannot yet write to your local Documents folder, so use Gemini CLI or Antigravity for the local build itself. |
 
-ChatGPT Work is still rolling out, so **Add a marketplace** may not be in your account yet — Codex, Claude, and OpenWork work today.
+ChatGPT Work is still rolling out, so **Add a marketplace** may not be in your account yet — Codex, Claude, OpenWork, Antigravity, and Gemini CLI work today.
 
 ## Getting started
 
@@ -65,6 +68,9 @@ skills/
   marketplace.json              # Claude marketplace catalog (repo root install)
 .agents/plugins/
   marketplace.json              # ChatGPT / Codex marketplace catalog
+.antigravity-plugin/
+  plugin.json                   # Google Antigravity native manifest
+gemini-extension.json           # Gemini CLI extension manifest (bundles skills/)
 assets/                         # icon + logo
 ```
 

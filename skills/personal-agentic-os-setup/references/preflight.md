@@ -15,6 +15,10 @@ If the write fails, say ONE sentence matched to the app:
   Codex            "I'm in the wrong directory. Run me from the folder you
                     want to build in."
   OpenWork         "No workspace yet — create one pointed at this folder."
+  Antigravity      "I can't write to your folder yet — open this folder as
+                    your workspace in Antigravity and tell me when it's done."
+  Gemini CLI       "I can't write to your folder yet — restart Gemini CLI from
+                    inside the folder you want to build in."
 
 Then wait. Do not offer a copy-paste workaround; there isn't one that works.
 
